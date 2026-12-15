@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root{font-family:'DM Sans',sans-serif;color:#edf3ff;background:#0b1220;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px;background:radial-gradient(ellipse at 50% 0%,#1b3552 0%,#0b1220 55%);min-height:100vh}
+button,input,select{font:inherit}
+.page-shell{max-width:1120px;margin:auto;padding:0 34px}
+.topbar{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff16}
+.brand{font-family:Manrope,sans-serif;font-size:19px;font-weight:800;letter-spacing:-.7px;color:#f4f7ff;text-decoration:none}
+.brand span:last-child{color:#65d9d0}
+.brand-icon{color:#ffd479;margin-right:9px;font-size:23px}
+.live-label{font-size:10px;letter-spacing:1.5px;color:#91a5bb;display:flex;align-items:center;gap:9px}
+.live-label i{width:7px;height:7px;border-radius:50%;background:#65d9d0;box-shadow:0 0 12px #65d9d0}
+.hero{text-align:center;padding:76px 0 42px}
+.eyebrow{font-size:10px;letter-spacing:2.3px;font-weight:700;color:#65d9d0}
+h1,h2,p{margin-top:0}
+h1{font-family:Manrope,sans-serif;font-size:clamp(42px,7vw,68px);line-height:1.08;letter-spacing:-3px;margin:17px 0}
+h1 span{color:#70d9d2}
+.hero>p{color:#9aabc0;font-size:15px;margin-bottom:30px}
+.search-form{max-width:660px;margin:auto;display:flex;align-items:center;background:#f6f8fc;padding:7px 8px 7px 19px;border-radius:13px;box-shadow:0 18px 55px #0005}
+.search-icon{font-size:26px;color:#61738b;transform:rotate(-20deg);margin-right:11px}
+.search-form input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:#1a2b40;font-size:14px}
+.search-form input::placeholder{color:#8795a7}
+.search-form button,.secondary-button{border:0;border-radius:9px;background:#1b9f9a;color:white;padding:13px 19px;font-weight:700;cursor:pointer}
+.search-form button span{font-size:18px;margin-left:8px}
+button:disabled{opacity:.55;cursor:wait}
+.city-picker{max-width:660px;margin:16px auto 0;padding:17px;text-align:left;border:1px solid #ffffff20;background:#13243a;border-radius:12px;display:grid;gap:10px}
+.city-picker label{font-size:12px;color:#aebed0}
+.city-picker select{width:100%;padding:12px;border-radius:8px;border:1px solid #31465d;background:#0d1a2b;color:#f2f6fc}
+.secondary-button{justify-self:end;padding:10px 14px}
+.error-message{max-width:660px;margin:14px auto 0;padding:12px 15px;text-align:left;color:#ffc4c4;background:#7b2e3a55;border:1px solid #b9586655;border-radius:9px;font-size:13px}
+.loading-line{margin:20px auto;color:#9eb2c9;font-size:13px;display:flex;align-items:center;justify-content:center;gap:10px}
+.loading-line span{width:14px;height:14px;border:2px solid #65d9d0;border-right-color:transparent;border-radius:50%;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.weather-section{max-width:850px;margin:26px auto 0}
+.section-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.section-heading h2{font-family:Manrope,sans-serif;font-size:28px;letter-spacing:-1px;margin:8px 0 2px}
+.section-heading p{font-size:12px;color:#8fa3b9;margin:0}
+.weather-condition{display:flex;align-items:center;gap:10px;color:#dce8f7;font-size:13px}
+.weather-condition span{font-size:27px}
+.main-weather-card{min-height:220px;padding:32px 38px;border-radius:18px;background:linear-gradient(115deg,#1d5268,#1d7e80);display:flex;align-items:center;justify-content:space-between;overflow:hidden;position:relative}
+.main-weather-card:after{content:'';position:absolute;width:260px;height:260px;border:1px solid #ffffff20;border-radius:50%;right:90px;top:-130px;box-shadow:0 0 0 30px #ffffff08,0 0 0 60px #ffffff06}
+.main-temp{display:flex;align-items:center;gap:22px;z-index:1}
+.sun-symbol{font-size:58px}
+.main-temp strong{font-family:Manrope,sans-serif;display:block;font-size:72px;line-height:1;letter-spacing:-5px}
+.main-temp div span{display:block;color:#c2e5e7;font-size:12px;margin-top:8px}
+.main-card-note{max-width:180px;color:#d0eeee;font-size:12px;line-height:1.6;z-index:1}
+.metrics-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:15px}
+.metric-card{background:#142238;border:1px solid #ffffff12;border-radius:13px;padding:19px 20px}
+.metric-icon{font-size:22px;margin-bottom:15px}
+.metric-label{font-size:11px;color:#8fa4bc}
+.metric-value{font-family:Manrope,sans-serif;font-weight:700;font-size:23px;margin-top:5px}
+.updated{text-align:right;color:#7f93aa;font-size:11px;margin-top:17px}
+.empty-state{text-align:center;padding:37px 20px 54px;color:#9aabc0}
+.empty-icon{font-size:37px;margin-bottom:12px}
+.empty-state h2{font-family:Manrope,sans-serif;color:#dce7f5;font-size:20px;margin-bottom:7px}
+.empty-state p{font-size:12px;margin:0}
+footer{border-top:1px solid #ffffff15;display:flex;justify-content:space-between;padding:23px 0 28px;color:#6f8299;font-size:10px;letter-spacing:.4px}
+footer span:first-child{letter-spacing:1.5px;color:#8ca5ba;font-weight:700}
+@media(max-width:650px){.page-shell{padding:0 18px}.topbar{height:70px}.live-label{font-size:8px}.hero{padding:58px 0 28px}h1{letter-spacing:-2px}.search-form{padding-left:12px}.search-form button{padding:12px}.section-heading{align-items:flex-start;gap:10px}.section-heading h2{font-size:22px}.weather-condition{font-size:11px}.main-weather-card{padding:26px 20px;min-height:185px}.main-temp{gap:10px}.sun-symbol{font-size:38px}.main-temp strong{font-size:58px}.main-card-note{max-width:110px;font-size:10px}.metrics-grid{grid-template-columns:1fr;gap:9px}.metric-card{display:grid;grid-template-columns:40px 1fr auto;align-items:center;padding:13px 15px}.metric-icon{margin:0}.metric-value{margin:0;font-size:19px}.updated{text-align:left}footer{gap:10px;flex-direction:column}}
